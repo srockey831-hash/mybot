@@ -7,7 +7,7 @@ import json, os, time, base64, threading, requests
 # ═════════════════════════════════════════════
 BOT_TOKEN  = "9178004938:AAEs_RI6-YIU_8OtR0Cj18GXQuDWKi6tdjw"
 OWNER_ID   = 9241814391
-RENDER_URL = "https://APNA-RENDER-LINK.onrender.com"
+RENDER_URL = "https://mybot-mz0n.onrender.com"
 # ═════════════════════════════════════════════
 
 bot = telebot.TeleBot(BOT_TOKEN)
